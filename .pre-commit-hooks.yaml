@@ -1,0 +1,5 @@
+- id: check-requirements
+  name: Check requirements.txt matches pip freeze
+  entry: bash check_requirements.sh
+  language: system
+  pass_filenames: false
